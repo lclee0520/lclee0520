@@ -33,6 +33,17 @@ Currently building the report/city-card domain for OMO, a platform helping peopl
 
 ---
 
+### Projects
+
+#### [Qletter](https://github.com/ted-workshop/user-interface-ssu) — YouTube Video Summary Report App (2026.11 ~ 12)
+User Interface course, team of 3 · [Demo Video](https://www.youtube.com/watch?v=McGC09ofgtg)
+
+- Built Android screens for report collections and comments, and verified them on a real device (Galaxy S25)
+- Built REST APIs for authentication, report search, collections, and comments
+- `Android (Java)` `Cloudflare Workers` `Hono` `D1`
+
+---
+
 ### Certifications
 - Craftsman Information Processing (2025.06)
 
