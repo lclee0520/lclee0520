@@ -42,6 +42,20 @@ User Interface course, team of 3 · [Demo Video](https://www.youtube.com/watch?v
 - Built REST APIs for authentication, report search, collections, and comments
 - `Android (Java)` `Cloudflare Workers` `Hono` `D1`
 
+#### [OMO](https://github.com/OMO-team/OMO-BE) — Overseas Stay Preparation Platform (2026.07 ~ 08)
+Backend for AI-powered city recommendations and preparation roadmaps
+
+- Designed Report domain APIs: city summaries, pros and cons, reviews, and 8 kinds of city stats
+- Crawled city living information into the DB as source data for Gemini-based AI reports
+- `Spring Boot` `JPA` `Gemini AI`
+
+#### [Brace](https://github.com/B-race/Brace-BE) — Team Recruiting Platform, MESH Hackathon (2026.06)
+Backend development and AWS infrastructure
+
+- Built JWT authentication/authorization and REST APIs for posts, applications, bookmarks, and notifications
+- Set up a VPC-based 3-tier architecture (EC2, RDS, ALB, ECR) with CI/CD via GitHub Actions
+- `Spring Boot` `AWS` `Docker` `GitHub Actions`
+
 ---
 
 ### Certifications
