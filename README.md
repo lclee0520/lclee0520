@@ -5,7 +5,7 @@ Backend Developer who turns real-world problems into reliable services.
 I'm a Computer Science student at Soongsil University, currently juggling multiple hackathon & team projects.
 I'm interested in backend architecture, API design, and cloud infrastructure (AWS, Docker).
 
-Currently building the report/city-card domain for OMO, a platform helping people prepare for working holidays and overseas exchange programs.
+Built the report/city-card domain for OMO, a platform helping people prepare for working holidays and overseas exchange programs.
 
 📌 Check out my portfolio on [Notion](https://childish-sailor-503.notion.site/381586fea233816dbbc7de981d8bcf51?pvs=74).
 
