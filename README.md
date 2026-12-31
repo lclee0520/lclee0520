@@ -1,4 +1,4 @@
-## 👋 Hi there, I'm lclee0520
+## 👋 Hi there, I'm Lee chanhyoung
 
 Backend Developer who turns real-world problems into reliable services.
 
